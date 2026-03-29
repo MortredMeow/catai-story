@@ -178,12 +178,16 @@ body {
   box-shadow: var(--shadow); transition: var(--transition); cursor: pointer;
 }
 .video-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
-.video-thumb { position: relative; aspect-ratio: 16/9; overflow: hidden; }
+.video-thumb { position: relative; aspect-ratio: 9/16; overflow: hidden; }
+.video-img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+.video-card:hover .video-img { transform: scale(1.05); }
 .video-placeholder {
   width: 100%; height: 100%;
   background: linear-gradient(135deg, #FFE8F0, #EDE0FF, #E0EAFF);
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
 }
+.video-link { text-decoration: none; color: inherit; display: block; }
+.video-link:hover { color: inherit; }
 .placeholder-emoji { font-size: 48px; }
 .placeholder-text { font-weight: 700; color: var(--text-light); font-size: 14px; }
 .play-overlay {
