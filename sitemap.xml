@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://mortredmeow.github.io/catai-story/</loc>
+    <lastmod>2026-04-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mortredmeow.github.io/catai-story/og-image.jpg</image:loc>
+      <image:title>CatAI Story - AI Cat Videos</image:title>
+      <image:caption>Funny AI-generated cat videos and cute pet content</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Featured Videos -->
+  <url>
+    <loc>https://youtube.com/shorts/u7u3iLIitos</loc>
+    <lastmod>2026-04-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/u7u3iLIitos/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>A Day as a Dog Walker (Cat Edition) - AI Cat Video</video:title>
+      <video:description>Hilarious AI-generated cat video! A cat pretending to be a dog walker. Watch funny cat content on CatAI Story.</video:description>
+      <video:content_loc>https://youtube.com/shorts/u7u3iLIitos</video:content_loc>
+      <video:publication_date>2024-01-01</video:publication_date>
+      <video:duration>60</video:duration>
+      <video:view_count>25000</video:view_count>
+      <video:tag>AI cat video</video:tag>
+      <video:tag>funny cat</video:tag>
+      <video:tag>dog walker</video:tag>
+      <video:category>Entertainment</video:category>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://youtube.com/shorts/-tCJxr33zxM</loc>
+    <lastmod>2026-04-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/-tCJxr33zxM/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Cat vs Phone - AI Cat Video</video:title>
+      <video:description>When your cat discovers smartphones... chaos ensues! Funny AI cat video by CatAI Story.</video:description>
+      <video:content_loc>https://youtube.com/shorts/-tCJxr33zxM</video:content_loc>
+      <video:publication_date>2024-01-01</video:publication_date>
+      <video:duration>60</video:duration>
+      <video:view_count>15000</video:view_count>
+      <video:tag>AI cat video</video:tag>
+      <video:tag>cat vs phone</video:tag>
+      <video:tag>funny cat</video:tag>
+      <video:category>Entertainment</video:category>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://youtube.com/shorts/cjZgXAUaPHM</loc>
+    <lastmod>2026-04-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/cjZgXAUaPHM/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Cat Mechanics on Duty - AI Cat Video</video:title>
+      <video:description>This cat can fix anything! AI-generated mechanic cat at work. Funny AI cat content.</video:description>
+      <video:content_loc>https://youtube.com/shorts/cjZgXAUaPHM</video:content_loc>
+      <video:publication_date>2024-01-01</video:publication_date>
+      <video:duration>60</video:duration>
+      <video:view_count>6200</video:view_count>
+      <video:tag>AI cat video</video:tag>
+      <video:tag>mechanic cat</video:tag>
+      <video:tag>working cat</video:tag>
+      <video:category>Entertainment</video:category>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://youtube.com/shorts/ryqiVrR-k5Y</loc>
+    <lastmod>2026-04-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/ryqiVrR-k5Y/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>A Day as an AI Doctor - Cat Edition</video:title>
+      <video:description>Dr. Cat is here to heal you with cuteness! AI-generated doctor cat video.</video:description>
+      <video:content_loc>https://youtube.com/shorts/ryqiVrR-k5Y</video:content_loc>
+      <video:publication_date>2024-01-01</video:publication_date>
+      <video:duration>60</video:duration>
+      <video:view_count>4000</video:view_count>
+      <video:tag>AI cat video</video:tag>
+      <video:tag>doctor cat</video:tag>
+      <video:tag>cute cat</video:tag>
+      <video:category>Entertainment</video:category>
+    </video:video>
+  </url>
+
+  <!-- Social Profiles -->
+  <url>
+    <loc>https://www.youtube.com/@Meow-Meow-Huh</loc>
+    <lastmod>2026-04-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.instagram.com/cataistory.official/</loc>
+    <lastmod>2026-04-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

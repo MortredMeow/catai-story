@@ -3,12 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CatAI Story — AI-Powered Cat Videos 🐱✨</title>
-  <meta name="description" content="CatAI Story — Where AI meets adorable cats. Watch AI-generated cat videos, yoga cats, funny pet stories and more!">
-  <meta property="og:title" content="CatAI Story — AI Cat Videos">
-  <meta property="og:description" content="Where AI meets adorable cats. Subscribe now!">
+  <title>CatAI Story — AI Cat Videos & Funny Pet Content | @Meow-Meow-Huh</title>
+  <meta name="description" content="Watch AI-generated cat videos on CatAI Story! Funny cat shorts, yoga cats, cute pet stories & more. Subscribe to @Meow-Meow-Huh for weekly AI cat content. 🐱✨">
+  <meta name="keywords" content="AI cat videos, funny cat videos, cat shorts, AI pets, cute cat content, Meow Meow Huh, yoga cats, AI generated animals, funny pet videos">
+  <meta name="author" content="CatAI Story">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://mortredmeow.github.io/catai-story/">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="CatAI Story — AI Cat Videos & Funny Pet Content">
+  <meta property="og:description" content="Watch AI-generated cat videos! Funny cat shorts, yoga cats & cute pet stories. Subscribe to @Meow-Meow-Huh 🐱">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mortredmeow.github.io/catai-story/">
+  <meta property="og:image" content="https://mortredmeow.github.io/catai-story/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="CatAI Story">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CatAI Story — AI Cat Videos & Funny Pet Content">
+  <meta name="twitter:description" content="Watch AI-generated cat videos! Funny cat shorts, yoga cats & cute pet stories 🐱">
+  <meta name="twitter:image" content="https://mortredmeow.github.io/catai-story/og-image.jpg">
+  
+  <!-- Structured Data - Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CatAI Story",
+    "alternateName": "@Meow-Meow-Huh",
+    "url": "https://mortredmeow.github.io/catai-story/",
+    "logo": "https://mortredmeow.github.io/catai-story/logo.png",
+    "sameAs": [
+      "https://www.youtube.com/@Meow-Meow-Huh",
+      "https://www.instagram.com/cataistory.official/"
+    ],
+    "description": "CatAI Story creates AI-generated cat videos featuring funny, cute, and entertaining pet content."
+  }
+  </script>
+  
+  <!-- Structured Data - VideoObject for top videos -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "A Day as a Dog Walker (Cat Edition)",
+    "description": "Watch this hilarious AI-generated cat video! A cat pretending to be a dog walker.",
+    "thumbnailUrl": "https://img.youtube.com/vi/u7u3iLIitos/maxresdefault.jpg",
+    "uploadDate": "2024-01-01",
+    "contentUrl": "https://youtube.com/shorts/u7u3iLIitos",
+    "embedUrl": "https://www.youtube.com/embed/u7u3iLIitos",
+    "interactionStatistic": {
+      "@type": "InteractionCounter",
+      "interactionType": { "@type": "WatchAction" },
+      "userInteractionCount": "25000"
+    }
+  }
+  </script>
+  
+  <!-- Preconnect for performance -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://img.youtube.com">
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -234,39 +294,55 @@
     </div>
   </section>
 
+  <!-- SEO Content Section - Hidden visually but indexed -->
+  <section class="seo-content" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;">
+    <h2>AI Cat Videos - Funny Cat Shorts and Cute Pet Content</h2>
+    <p>CatAI Story creates the best AI-generated cat videos on YouTube. Watch funny cat shorts featuring yoga cats, dancing cats, working cats, and more adorable AI pet content. Subscribe to @Meow-Meow-Huh for weekly funny cat videos!</p>
+    <p>Popular AI cat video categories: funny cat videos, cute cat shorts, yoga cats, AI pet videos, Meow Meow Huh channel, cat stories, AI generated animals</p>
+    <h3>About Our AI Cat Content</h3>
+    <p>We use cutting-edge artificial intelligence technology to create unique and entertaining cat videos. From cats doing yoga to cats working as doctors and mechanics, our AI-generated content brings joy to cat lovers worldwide.</p>
+    <h3>Connect With Us</h3>
+    <p>Follow CatAI Story on YouTube @Meow-Meow-Huh and Instagram @cataistory.official for daily cute cat content!</p>
+  </section>
+
   <!-- Contact / Footer -->
-  <footer class="footer" id="contact">
+  <footer class="footer" id="contact" itemscope itemtype="https://schema.org/WPFooter">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="footer-logo">🐱 CatAI Story</div>
-          <p>Where AI meets adorable cats.<br>New videos every week!</p>
+        <div class="footer-brand" itemscope itemtype="https://schema.org/Organization">
+          <meta itemprop="name" content="CatAI Story">
+          <meta itemprop="alternateName" content="@Meow-Meow-Huh">
+          <meta itemprop="url" content="https://mortredmeow.github.io/catai-story/">
+          <div class="footer-logo" itemprop="logo">🐱 CatAI Story</div>
+          <p itemprop="description">Where AI meets adorable cats. Watch AI-generated cat videos, funny cat shorts & cute pet content. New videos every week!</p>
         </div>
         <div class="footer-links">
           <h4>Quick Links</h4>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#videos">Videos</a></li>
-            <li><a href="#about">About</a></li>
-          </ul>
+          <nav aria-label="Footer navigation">
+            <ul>
+              <li><a href="#home" title="AI Cat Videos Home">Home</a></li>
+              <li><a href="#videos" title="Watch Funny Cat Videos">Videos</a></li>
+              <li><a href="#about" title="About CatAI Story">About</a></li>
+            </ul>
+          </nav>
         </div>
         <div class="footer-social">
           <h4>Follow Us</h4>
           <div class="social-icons">
-            <a href="https://www.youtube.com/@Meow-Meow-Huh" target="_blank" class="social-link youtube" title="YouTube">
-              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31.5 31.5 0 000 12a31.5 31.5 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31.5 31.5 0 0024 12a31.5 31.5 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+            <a href="https://www.youtube.com/@Meow-Meow-Huh" target="_blank" class="social-link youtube" title="Subscribe to CatAI Story on YouTube" rel="noopener noreferrer" itemprop="sameAs">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-label="YouTube"><path fill="currentColor" d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31.5 31.5 0 000 12a31.5 31.5 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31.5 31.5 0 0024 12a31.5 31.5 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
             </a>
-            <a href="https://www.instagram.com/cataistory.official/" target="_blank" class="social-link instagram" title="Instagram">
-              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            <a href="https://www.instagram.com/cataistory.official/" target="_blank" class="social-link instagram" title="Follow CatAI Story on Instagram" rel="noopener noreferrer" itemprop="sameAs">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-label="Instagram"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
             </a>
           </div>
           <div class="footer-contact">
             <h4>Contact</h4>
-            <p>📧 meowmeowmeow23333@gmail.com</p>
+            <p>📧 <a href="mailto:meowmeowmeow23333@gmail.com" itemprop="email">meowmeowmeow23333@gmail.com</a></p>
           </div>
         </div>
       </div>
-      <div class="footer-bottom">
+      <div class="footer-bottom" role="contentinfo">
         <p>© 2026 CatAI Story. Made with 💖 and AI. All rights reserved.</p>
         <p class="footer-cat">🐱 Meow~</p>
       </div>
